@@ -18,7 +18,7 @@
 
 ---
 
-I build production systems end to end on my own — Laravel backend, React Native
+**Since 2021** I have been building production systems end to end on my own — Laravel backend, React Native
 mobile, Electron desktop, server setup and organic SEO included.
 
 My specialty is **payments and marketplace infrastructure**: the iyzico
@@ -27,6 +27,7 @@ commission splitting. My second field is **Google organic SEO** — I have run
 more than 15 business sites single-handedly, from design through to ranking.
 
 ```
+Professional experience    ~6 years  (since January 2021, continuously in production)
 Platforms in production    2  (classifieds platform + multi-vendor marketplace)
 Production code            75,000+ lines  ·  85 models  ·  178 migrations
 Tests                      51 test files  ·  PHPUnit + PHPStan
@@ -39,7 +40,7 @@ Delivery surfaces          Web · REST API · Android · iOS · Desktop
 ## 🚀 Platforms in Production
 
 ### [kiralatsat.com](https://kiralatsat.com) — Classifieds Platform · `Live`
-**Lead Software Engineer (Backend)** · PHP / Laravel
+**Lead Software Engineer (Backend)** · PHP / Laravel · January 2021 – Present
 
 Real estate, vehicles, car rental, new developments and tradesperson/service
 listings. The entire backend architecture is mine; in production with thousands
