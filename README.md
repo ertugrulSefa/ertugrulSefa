@@ -1,8 +1,8 @@
 <h1 align="center">Ertuğrul Sefa Taşdemir</h1>
 
 <p align="center">
-  <b>Full-Stack Geliştirici</b> · Ödeme &amp; pazaryeri altyapısı · Laravel / PHP · SEO<br>
-  İstanbul, Türkiye · İstanbul Medipol Üniversitesi — Siber Güvenlik
+  <b>Full-Stack Developer</b> · Payments &amp; marketplace infrastructure · Laravel / PHP · SEO<br>
+  İstanbul, Türkiye · İstanbul Medipol University — Cybersecurity
 </p>
 
 <p align="center">
@@ -18,109 +18,110 @@
 
 ---
 
-Üretimde çalışan sistemleri uçtan uca tek başıma kuruyorum — Laravel backend,
-React Native mobil, Electron masaüstü, sunucu kurulumu ve organik SEO dahil.
+I build production systems end to end on my own — Laravel backend, React Native
+mobile, Electron desktop, server setup and organic SEO included.
 
-Uzmanlık alanım **ödeme ve pazaryeri altyapısı**: iyzico alt üye işyeri
-(submerchant) modeli, escrow korumalı ödeme akışı, satıcı cüzdanları ve
-komisyon dağıtımı. İkinci alanım **Google organik SEO** — 15'ten fazla işletme
-sitesini tasarımdan sıralamaya kadar tek başıma yürüttüm.
+My specialty is **payments and marketplace infrastructure**: the iyzico
+submerchant model, escrow-protected payment flows, seller wallets and
+commission splitting. My second field is **Google organic SEO** — I have run
+more than 15 business sites single-handedly, from design through to ranking.
 
 ```
-Üretimdeki platform      2  (ilan platformu + çok satıcılı pazaryeri)
-Üretim kodu              75.000+ satır  ·  85 model  ·  178 migration
-Test                     51 test dosyası  ·  PHPUnit + PHPStan
-SEO sitesi               15+  ·  çoğu hedef kelimelerde Google ilk sayfa
-Teslim türü              Web · REST API · Android · iOS · Masaüstü
+Platforms in production    2  (classifieds platform + multi-vendor marketplace)
+Production code            75,000+ lines  ·  85 models  ·  178 migrations
+Tests                      51 test files  ·  PHPUnit + PHPStan
+SEO sites                  15+  ·  most on Google page one for target keywords
+Delivery surfaces          Web · REST API · Android · iOS · Desktop
 ```
 
 ---
 
-## 🚀 Üretimdeki Platformlar
+## 🚀 Platforms in Production
 
-### [kiralatsat.com](https://kiralatsat.com) — İlan Platformu · `Yayında`
-**Baş Yazılım Geliştirici (Backend)** · PHP / Laravel
+### [kiralatsat.com](https://kiralatsat.com) — Classifieds Platform · `Live`
+**Lead Software Engineer (Backend)** · PHP / Laravel
 
-Emlak, vasıta, kiralık araç, yeni projeler ve usta/hizmet ilanları. Backend
-mimarisinin tamamı bana ait; binlerce aktif ilan ve on binlerce hizmet kaydıyla
-üretimde.
+Real estate, vehicles, car rental, new developments and tradesperson/service
+listings. The entire backend architecture is mine; in production with thousands
+of active listings and tens of thousands of service records.
 
-`iyzico ödeme` · `e-Devlet (EİDS) doğrulama` · `doğal dil ile ilan arama (AI)` ·
-`3 üyelik tipi` · `il/ilçe filtreleme` · `KVKK & ETİS uyumluluk`
+`iyzico payments` · `e-Devlet (EİDS) identity verification` ·
+`natural-language listing search (AI)` · `3 membership tiers` ·
+`province/district filtering` · `KVKK & ETİS compliance`
 
-### neistersenal.com — Çok Satıcılı Pazaryeri
-**Backend Lideri** (3 kişilik ekip) · PHP / Laravel · 44.339 satır · 42 model · 105 migration · 51 test
+### neistersenal.com — Multi-Vendor Marketplace
+**Backend Lead** (team of 3) · PHP / Laravel · 44,339 lines · 42 models · 105 migrations · 51 tests
 
-Ödeme altyapısı, finans akışları ve pazaryeri entegrasyonu bana aitti.
+Payment infrastructure, financial flows and marketplace integration were mine.
 
-- **Submerchant ödeme** — satıcı bazlı dağılım, platform komisyonu, mutabakat
-- **Escrow** — ödeme teslimattan 14 gün sonra serbest bırakılır; alıcı koruması
-- **Satıcı cüzdanı**, işlem kayıtları, uyuşmazlık yönetimi, abonelik planları
-- **Trendyol entegrasyonu** — ürün ve sipariş senkronizasyonu
-- **Kargo otomasyonu** — etiket üretimi, durum takibi, desi farkı, ücret mahsubu
-- **Altyapı** — Horizon · Pulse · Reverb (WebSocket) · Meilisearch · Redis · AWS S3+SNS
-- **Performans** — ürün listelemede 30 sorgu → 7 · görsel 538 KB → 193 KB
-- **Teknik SEO** — 583 sayfaya özgün meta, sıfırdan sitemap, 301 kanonikleştirme
+- **Submerchant payments** — per-seller settlement, platform commission, reconciliation
+- **Escrow** — funds released 14 days after delivery; buyer protection
+- **Seller wallets**, transaction ledger, dispute resolution, subscription plans
+- **Trendyol integration** — product and order synchronisation
+- **Shipping automation** — label generation, status tracking, volumetric-weight differences, fee offsetting
+- **Infrastructure** — Horizon · Pulse · Reverb (WebSocket) · Meilisearch · Redis · AWS S3+SNS
+- **Performance** — product listing 30 queries → 7 · images 538 KB → 193 KB
+- **Technical SEO** — unique meta for 583 pages, sitemap built from scratch, 301 canonicalisation
 
 ---
 
-## 📦 Ürünler &amp; Projeler
+## 📦 Products &amp; Projects
 
-| Proje | Ne yapar | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| **Maven HoReCa AI Kit** | Multi-tenant restoran yönetimi. WhatsApp/Telegram AI sipariş botu + masa QR sipariş + kasa paneli + masaüstü uygulama. 30.332 satır, 43 model. | Laravel · Livewire · Electron · WhatsApp/Telegram API |
-| **neistersenal Mobile** | Pazaryerinin iOS/Android uygulaması. Google giriş, push bildirim, çevrimdışı durum. | React Native · Expo · TypeScript |
-| **Controlist** | Android öz-disiplin uygulaması. Accessibility Service ile uygulama kilidi, saat manipülasyonuna karşı *trusted clock*, ML Kit ile kamerayla şınav sayma. 46 Kotlin dosyası, 20+ ekran, GitHub Actions CI/CD. | Kotlin · ML Kit · CameraX |
-| **deneklerdenmektuplar** | Uçtan uca şifreli, ileri tarihli mektup platformu. Sunucu içeriği okuyamaz, alıcı tarihten önce açamaz. | TypeScript · Hono · Web Crypto |
-| **Xrtu** | Telegram'dan komut alan, Gemini ile karar verip kod işlerini Claude Code'a devreden otomasyon ajanı. | Python · Gemini API |
-| **Ağ Keşif Aracı** | ARP tarama, port/servis tespiti, OS parmak izi ve web uygulama taramasını tek akışta toplayan keşif aracı. | Python · Kali Linux |
-| **AI Model Doğrulama** | Bir dil modelinin kabiliyet sınırlarını zararlı çıktı üretmeden, sahteciliğe kapalı doğrulayan ölçüm hattı. | Python |
+| **Maven HoReCa AI Kit** | Multi-tenant restaurant management. WhatsApp/Telegram AI ordering bot + QR table ordering + POS panel + desktop app. 30,332 lines, 43 models. | Laravel · Livewire · Electron · WhatsApp/Telegram API |
+| **neistersenal Mobile** | The marketplace's iOS/Android app. Google sign-in, push notifications, offline state handling. | React Native · Expo · TypeScript |
+| **Controlist** | Android self-discipline app. App locking via Accessibility Service, a *trusted clock* resistant to system-time tampering, camera-based push-up counting with ML Kit. 46 Kotlin files, 20+ screens, GitHub Actions CI/CD. | Kotlin · ML Kit · CameraX |
+| **deneklerdenmektuplar** | End-to-end encrypted, future-dated letter platform. The server cannot read the contents; the recipient cannot open them before the chosen date. | TypeScript · Hono · Web Crypto |
+| **Xrtu** | Automation agent that takes commands over Telegram, reasons with Gemini and delegates coding work to Claude Code. | Python · Gemini API |
+| **Network Discovery Tool** | Reconnaissance tool combining ARP scanning, port/service detection, OS fingerprinting and web application scanning in a single flow. | Python · Kali Linux |
+| **AI Model Evaluation** | Measurement pipeline that verifies a language model's capability boundaries without producing harmful output and without room for gaming the result. | Python |
 
 ---
 
-## 🔍 SEO Portföyü
+## 🔍 SEO Portfolio
 
-Tasarımdan yayına ve organik sıralamaya kadar tek başıma yürüttüğüm siteler —
-çoğu Astro ile statik üretildi, tamamı Cloudflare arkasında:
+Sites I ran single-handedly from design through launch to organic ranking —
+most statically generated with Astro, all behind Cloudflare:
 
-| Site | Sektör | Sonuç |
+| Site | Sector | Result |
 |---|---|---|
-| [antalyaklima724.com](https://antalyaklima724.com) | Klima servisi | 7/24 acil servis konumlandırması |
-| [antalyahurdacim.com](https://antalyahurdacim.com) | Hurda alımı | Şehirde en görünür site |
-| [klimabeyazesyaservisim.com](https://klimabeyazesyaservisim.com) | Beyaz eşya servisi | 6 hedef kelimede ilk sayfa |
-| [merpolkapi.com](https://merpolkapi.com) | Kapı üretimi | Teklif talepleri ~3× arttı |
-| [codeprime.com.tr](https://codeprime.com.tr) | Yazılım / ajans | Kurumsal site |
+| [antalyaklima724.com](https://antalyaklima724.com) | HVAC service | 24/7 emergency-service positioning |
+| [antalyahurdacim.com](https://antalyahurdacim.com) | Scrap metal | Most visible site in the city |
+| [klimabeyazesyaservisim.com](https://klimabeyazesyaservisim.com) | Appliance repair | Page one for 6 target keywords |
+| [merpolkapi.com](https://merpolkapi.com) | Door manufacturing | Quote requests up ~3× |
+| [codeprime.com.tr](https://codeprime.com.tr) | Software / agency | Corporate site |
 
-Ayrıca çilingir, oto anahtar, kombi servisi, araç kurtarma, oto lastik ve
-şekerleme sektörlerinde 10+ site daha.
+Plus 10+ more sites across locksmithing, automotive key cutting, boiler
+servicing, vehicle recovery, tyre services and confectionery.
 
-**Yöntem:** Astro statik üretim · programatik ilçe/bölge sayfaları ·
-LocalBusiness schema · sitemap &amp; blog mimarisi · Core Web Vitals ·
-Search Console ile sıralama takibi
+**Method:** Astro static generation · programmatic district/region pages ·
+LocalBusiness schema · sitemap &amp; blog architecture · Core Web Vitals ·
+rank tracking via Search Console
 
 ---
 
-## 🛠 Teknik Yığın
+## 🛠 Tech Stack
 
-**Ödeme &amp; Finans** — iyzico · submerchant modeli · escrow · komisyon dağıtımı · satıcı cüzdanı · mutabakat · e-Devlet (EİDS)
+**Payments &amp; Finance** — iyzico · submerchant model · escrow · commission splitting · seller wallets · reconciliation · e-Devlet (EİDS)
 
 **Backend** — PHP · Laravel · Filament · Livewire · Horizon · Pulse · Reverb · Sanctum · Scout · Python · MySQL · Redis
 
 **Frontend** — TypeScript · React · Astro · Tailwind · Vite · Bootstrap
 
-**Mobil &amp; Masaüstü** — Kotlin · Android SDK · CameraX · ML Kit · React Native · Expo · EAS · Electron
+**Mobile &amp; Desktop** — Kotlin · Android SDK · CameraX · ML Kit · React Native · Expo · EAS · Electron
 
-**Entegrasyon** — Trendyol API · WhatsApp Business API · Telegram Bot API · AWS S3/SNS · Gemini API · Google Sign-In · Meilisearch
+**Integrations** — Trendyol API · WhatsApp Business API · Telegram Bot API · AWS S3/SNS · Gemini API · Google Sign-In · Meilisearch
 
-**DevOps &amp; Kalite** — Hetzner · Google Cloud · Cloudflare · GitHub Actions · Linux · PHPUnit · PHPStan
+**DevOps &amp; Quality** — Hetzner · Google Cloud · Cloudflare · GitHub Actions · Linux · PHPUnit · PHPStan
 
-**Güvenlik** — KVKK/ETİS · CSRF &amp; mass-assignment sertleştirme · uçtan uca şifreleme · Kali Linux · ağ keşfi
+**Security** — KVKK/ETİS (TR data protection) · CSRF &amp; mass-assignment hardening · end-to-end encryption · Kali Linux · network reconnaissance
 
 ---
 
 <p align="center">
   <a href="mailto:ertugrulsefatasdemir@gmail.com">
-    <img src="https://img.shields.io/badge/E--posta-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
   <a href="https://kiralatsat.com">
     <img src="https://img.shields.io/badge/Web-kiralatsat.com-0A66C2?style=for-the-badge">
